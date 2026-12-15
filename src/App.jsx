@@ -25,7 +25,7 @@ function App() {
           <span className="tag">WELCOME TO DEVSPACE</span>
 
           <h1>
-            Build Something with CI/CD
+            Build Something with CI/CD pipeline
             <span> Amazing.</span>
           </h1>
 
